@@ -1,4 +1,4 @@
-# Lacuna
+# Ryhti OSM Import
 
 Local tool for importing Finnish address data semi-automatically into OpenStreetMap. It handles the spatial comparison of official building and address data with OSM extracts, writes per-cell address review packages, and helps the user through the changeset review process. The tool does not propose new building geometries.
 
@@ -24,9 +24,9 @@ See [`docs/PIPELINE.md`](docs/PIPELINE.md) for a detailed description of the mat
 
 ## Usage
 
-The binary can be downloaded as a pre-compiled [release](https://github.com/dyyniorg/lacuna/releases/latest) or built manually with `cargo build --release`.
+The binary can be downloaded as a pre-compiled [release](https://github.com/dyyniorg/ryhti-osm-import/releases/latest) or built manually with `cargo build --release`.
 
-The tool can be used via the CLI or the local web UI, which is the default. Running `lacuna` without arguments starts the web UI at `http://localhost:3000`. Use `--listen-all` to listen on `0.0.0.0:3000` instead.
+The tool can be used via the CLI or the local web UI, which is the default. Running `ryhti-osm-import` without arguments starts the web UI at `http://localhost:3000`. Use `--listen-all` to listen on `0.0.0.0:3000` instead.
 
 See [`docs/USAGE.md`](docs/USAGE.md) for a detailed description of the full workflow with the JOSM editor.
 
@@ -35,8 +35,8 @@ See [`docs/USAGE.md`](docs/USAGE.md) for a detailed description of the full work
 CLI modes require `--municipality <code>`. A complete list of municipality codes is available at [stat.fi](https://stat.fi/en/luokitukset/kunta/kunta_1_20260101).
 
 ```sh
-lacuna --municipality <code> --review
-lacuna --municipality <code> --fetch
+ryhti-osm-import --municipality <code> --review
+ryhti-osm-import --municipality <code> --fetch
 ```
 
 Use only one of `--review` or `--fetch` at a time.

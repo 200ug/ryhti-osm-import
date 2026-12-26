@@ -29,7 +29,7 @@ pub fn save_existing_osm(path: &Path, ways: &[ExistingWay]) -> Result<(), Review
     }
 
     let mut xml = String::from("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n");
-    xml.push_str("<osm version=\"0.6\" generator=\"lacuna\">\n");
+    xml.push_str("<osm version=\"0.6\" generator=\"ryhti-osm-import\">\n");
 
     let mut next_id: i64 = -1;
 

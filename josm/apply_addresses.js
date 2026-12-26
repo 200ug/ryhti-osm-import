@@ -8,7 +8,7 @@
 //  3. Run this script.
 //
 // Ways are matched by their OSM ID. Only addr:* tags are copied. Geometry,
-// other tags, and `lacuna:review` are left alone. Ways that already have an
+// other tags, and `ryhti-osm-import:review` are left alone. Ways that already have an
 // address are skipped and reported. Only the downloaded layer is uploaded.
 //
 // ** NOTE: Requires the JOSM Scripting plugin with GraalJS (API v3). **

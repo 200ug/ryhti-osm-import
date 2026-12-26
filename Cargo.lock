@@ -757,21 +757,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "lacuna"
-version = "0.4.0"
-dependencies = [
- "geo",
- "osmpbf",
- "proj4rs",
- "reqwest",
- "roxmltree",
- "rstar",
- "serde",
- "serde_json",
- "tiny_http",
-]
-
-[[package]]
 name = "libc"
 version = "0.2.191"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1278,6 +1263,21 @@ name = "rustversion"
 version = "1.0.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
+
+[[package]]
+name = "ryhti-osm-import"
+version = "0.4.0"
+dependencies = [
+ "geo",
+ "osmpbf",
+ "proj4rs",
+ "reqwest",
+ "roxmltree",
+ "rstar",
+ "serde",
+ "serde_json",
+ "tiny_http",
+]
 
 [[package]]
 name = "ryu"

@@ -207,7 +207,7 @@ fn text_value<'a>(address: Option<&'a Value>, key: &str) -> &'a str {
 }
 
 fn address_tags(entries: [(&str, &str); 4]) -> Vec<(String, String)> {
-    let mut tags = vec![("lacuna:review".to_string(), "yes".to_string())];
+    let mut tags = vec![("ryhti-osm-import:review".to_string(), "yes".to_string())];
 
     for (key, value) in entries {
         if !value.is_empty() {

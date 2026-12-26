@@ -41,7 +41,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: taiki-e/upload-rust-binary-action@v1
         with:
-          bin: lacuna
+          bin: ryhti-osm-import
           target: ${{ matrix.target }}
           build-tool: ${{ matrix.build_tool }}
           tar: unix

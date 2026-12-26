@@ -15,7 +15,7 @@ pub const DEFAULT_LISTEN: &str = "127.0.0.1:3000";
 const ALL_INTERFACES_LISTEN: &str = "0.0.0.0:3000";
 
 pub const HELP: &str = "\
-Usage: lacuna [OPTIONS]
+Usage: ryhti-osm-import [OPTIONS]
 
 Run without options to start the web UI.
 
@@ -314,7 +314,7 @@ pub mod test_support {
     impl TempDir {
         pub fn new(prefix: &str, label: &str) -> Self {
             let path = std::env::temp_dir().join(format!(
-                "lacuna-{prefix}-test-{label}-{}-{}",
+                "ryhti-osm-import-{prefix}-test-{label}-{}-{}",
                 std::process::id(),
                 COUNTER.fetch_add(1, Ordering::Relaxed)
             ));

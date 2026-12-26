@@ -1,0 +1,17 @@
+/* Review highlighter style for JOSM & Ryhti OSM Import.
+ *
+ * Highlights every item from the review packages that was not checked yet.
+ * Delete the `ryhti-osm-import:review` tag on an object once it is reviewed, and the
+ * highlight goes away. Remember to remove all remaining `ryhti-osm-import:*` tags 
+ * before uploading the changes to OSM!
+ */
+
+node["ryhti-osm-import:review"],
+way["ryhti-osm-import:review"],
+relation["ryhti-osm-import:review"] {
+    color: #1500FF;
+    fill-color: #1500FF;
+    fill-opacity: 0.3;
+    width: 3;
+}
+

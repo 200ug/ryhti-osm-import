@@ -680,8 +680,8 @@ mod tests {
     fn index_title_contains_version() {
         let html = index_html();
         let version = format!("v{}", crate::VERSION);
-        assert!(html.contains(&format!("<title>Lacuna ({version})</title>")));
-        assert!(html.contains(&format!("<h1>Lacuna ({version})</h1>")));
+        assert!(html.contains(&format!("<title>Ryhti OSM Import ({version})</title>")));
+        assert!(html.contains(&format!("<h1>Ryhti OSM Import ({version})</h1>")));
     }
 
     #[test]
@@ -772,7 +772,7 @@ mod tests {
         .unwrap();
         fs::write(
             cell_dir.join("addresses.osm"),
-            "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<osm version=\"0.6\" generator=\"lacuna\">\n</osm>\n",
+            "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<osm version=\"0.6\" generator=\"ryhti-osm-import\">\n</osm>\n",
         )
         .unwrap();
 

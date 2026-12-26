@@ -515,7 +515,7 @@ mod tests {
 
         let addresses = fs::read_to_string(cell_dir.join("addresses.osm")).unwrap();
         assert!(addresses.contains("way id=\"100\""));
-        assert!(addresses.contains("lacuna:review"));
+        assert!(addresses.contains("ryhti-osm-import:review"));
     }
 
     #[test]

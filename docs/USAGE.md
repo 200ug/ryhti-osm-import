@@ -44,10 +44,10 @@ Review cells use a fixed national grid in WGS84 (EPSG:4326) with origin 17.0E, 5
 
 1. Run the review and select a cell in the web UI.
 2. Copy the OSM download URL for the cell, or use the URL in `osm_bbox.txt`. Paste the URL into JOSM to download the cell area.
-3. Open the cell `addresses.osm` layer. Use `josm/lacuna-review.mapcss` to highlight objects with the `lacuna:review` helper tag.
+3. Open the cell `addresses.osm` layer. Use `josm/ryhti-osm-import-review.mapcss` to highlight objects with the `ryhti-osm-import:review` helper tag.
 4. Review the address proposals in the `addresses.osm` layer.
 5. Activate the downloaded OSM data layer and run `josm/apply_addresses.js`. The script copies the address tags from the review layer onto the matching OSM ways.
-6. Review the changes and upload only the downloaded OSM data layer. Remember to remove all remaining `lacuna:*` tags before upload.
+6. Review the changes and upload only the downloaded OSM data layer. Remember to remove all remaining `ryhti-osm-import:*` tags before upload.
 7. Mark the cell done in the web UI.
 
 Only existing OSM ways receive address proposals. The tool does not propose new building geometries.
